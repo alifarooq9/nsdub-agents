@@ -1,0 +1,6 @@
+{
+  "name": "nsdub",
+  "bin": "nsdub",
+  "baseUrl": "https://www.nsdub.company",
+  "ask": true
+}

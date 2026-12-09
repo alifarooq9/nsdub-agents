@@ -1,0 +1,31 @@
+{
+  "name": "nsdub-cli",
+  "version": "0.1.0",
+  "description": "Command line for nsdub: sign in by code, call its tools, read its pages.",
+  "type": "module",
+  "bin": {
+    "nsdub": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "client.js",
+    "tools.js",
+    "app.json"
+  ],
+  "homepage": "https://www.nsdub.company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alifarooq9/nsdub-agents.git",
+    "directory": "packages/cli"
+  },
+  "keywords": [
+    "cli",
+    "link management",
+    "short links",
+    "link attribution",
+    "affiliate programs"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

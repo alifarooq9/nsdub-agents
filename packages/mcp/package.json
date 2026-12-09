@@ -1,0 +1,33 @@
+{
+  "name": "nsdub-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for nsdub, over STDIO: its tools with your own sign-in.",
+  "type": "module",
+  "bin": {
+    "nsdub-mcp": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "client.js",
+    "tools.js",
+    "app.json"
+  ],
+  "homepage": "https://www.nsdub.company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alifarooq9/nsdub-agents.git",
+    "directory": "packages/mcp"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "link management",
+    "short links",
+    "link attribution",
+    "affiliate programs"
+  ],
+  "mcpName": "company.nsdub/nsdub",
+  "engines": {
+    "node": ">=20"
+  }
+}

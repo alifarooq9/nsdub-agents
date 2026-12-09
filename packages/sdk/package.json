@@ -1,0 +1,38 @@
+{
+  "name": "nsdub-sdk",
+  "version": "0.1.0",
+  "description": "JavaScript SDK for nsdub: call its tools over HTTPS.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "tools.js",
+    "tools.d.ts"
+  ],
+  "homepage": "https://www.nsdub.company",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alifarooq9/nsdub-agents.git",
+    "directory": "packages/sdk"
+  },
+  "keywords": [
+    "sdk",
+    "api",
+    "link management",
+    "short links",
+    "link attribution",
+    "affiliate programs"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

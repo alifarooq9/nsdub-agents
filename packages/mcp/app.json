@@ -1,0 +1,8 @@
+{
+  "name": "nsdub",
+  "bin": "nsdub-mcp",
+  "store": "nsdub",
+  "baseUrl": "https://www.nsdub.company",
+  "ask": true,
+  "start": "mcp"
+}

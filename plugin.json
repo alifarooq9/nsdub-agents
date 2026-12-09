@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nsdub",
+  "version": "0.1.0",
+  "description": "nsdub is a test copy of Dub: short links you can share and track. Use your own domain, sort links into folders and tags, see clicks, leads and sales, and run a partner program. Its assistant does this for you when you ask in plain words, and asks you first before big changes like deleting links.",
+  "homepage": "https://www.nsdub.company",
+  "repository": "https://github.com/alifarooq9/nsdub-agents",
+  "keywords": [
+    "link management",
+    "short links",
+    "link attribution",
+    "affiliate programs"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "developerName": "nsdub",
+        "supportURL": "/contact",
+        "privacyPolicyURL": "/privacy"
+      }
+    }
+  }
+}
